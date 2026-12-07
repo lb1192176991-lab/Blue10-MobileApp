@@ -14,6 +14,7 @@
     "qa": "npm run prettier && npm run lint && npm run type-check && npm test",
     "type-check": "tsc --noEmit",
     "test": "jest",
+    "test:coverage": "jest --coverage",
     "unimported": "npx unimported",
     "build:android": "eas build --local --profile development --platform android",
     "build:ios": "eas build --local --profile development-simulator --platform ios",
@@ -99,6 +100,25 @@
     "moduleNameMapper": {
       "^@/assets/(.*)$": "<rootDir>/assets/$1",
       "^@/(.*)$": "<rootDir>/src/$1"
+    },
+    "collectCoverageFrom": [
+      "App.tsx",
+      "src/**/*.{ts,tsx}",
+      "!src/**/__tests__/**",
+      "!src/**/*.d.ts"
+    ],
+    "coverageReporters": [
+      "text-summary",
+      "json-summary",
+      "lcov"
+    ],
+    "coverageThreshold": {
+      "global": {
+        "statements": 6,
+        "branches": 5,
+        "functions": 9,
+        "lines": 6
+      }
     }
   }
 }
