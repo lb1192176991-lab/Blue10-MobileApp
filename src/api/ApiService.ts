@@ -189,7 +189,6 @@ export class ApiService {
     // request debugger
     if (inDevelopment()) {
       this.axiosInstance.interceptors.response.use((response) => {
-        // eslint-disable-next-line no-console
         console.log('Response:', response.request._url, response.status);
         return response;
       });
