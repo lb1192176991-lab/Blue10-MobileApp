@@ -179,7 +179,7 @@ export const nl: TranslationKeysType = {
     invoice_type_label: 'Type',
     ledger_entry_number_label: 'Boekstuknummer',
     relation_label: 'Leverancier',
-    search_placeholder: 'Vrij zoeken',
+    search_placeholder: 'Zoeken in omschrijving',
     status_label: 'Overzicht',
     status_placeholder: 'Alles',
     title: 'Vind een factuur',

@@ -178,7 +178,7 @@ export const en: TranslationKeysType = {
     invoice_type_label: 'Type',
     ledger_entry_number_label: 'Ledger entry no.',
     relation_label: 'Supplier',
-    search_placeholder: 'Search...',
+    search_placeholder: 'Search in description',
     status_label: 'Overview',
     status_placeholder: 'All',
     title: 'Find an invoice',
