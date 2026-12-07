@@ -90,7 +90,7 @@ export const HistoryScreen = () => {
         } else if (entry.isFile()) {
           if (entry.name.endsWith('.jpg') || entry.name.endsWith('.png')) {
             if (!groupedImages['Uncategorized']) {
-              groupedImages['Uncategorized'] = { images: [] };
+              groupedImages['Uncategorized'] = { companyName: '', images: [] };
             }
             groupedImages['Uncategorized'].images.push('file://' + entry.path);
           }

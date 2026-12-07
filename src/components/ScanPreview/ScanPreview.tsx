@@ -49,7 +49,6 @@ export const ScanPreview: React.FC<Props> = ({
     if (images.length === 0 || selectedImageIndex === undefined) {
       // <ImageBackground /> requires an image, set a 1x1 pixel transparent PNG
       return {
-        // eslint-disable-next-line max-len
         uri: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=',
       };
     }

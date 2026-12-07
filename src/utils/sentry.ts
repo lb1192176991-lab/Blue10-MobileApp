@@ -14,7 +14,6 @@ export const captureError = (
 ) => {
   if (inDevelopment()) {
     if (reason instanceof AxiosError) {
-      // eslint-disable-next-line no-console
       console.log({
         extra,
         fallbackMessage,
@@ -24,7 +23,6 @@ export const captureError = (
       });
       return;
     }
-    // eslint-disable-next-line no-console
     console.log({ extra, fallbackMessage, level, reason });
   }
 

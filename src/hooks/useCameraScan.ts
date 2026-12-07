@@ -22,10 +22,7 @@ export const useCameraScan = ({ onEmptyResults }: useCameraScanParams) => {
       setHasPendingImages(true);
       const rotatedImagePaths: string[] = [];
 
-      if (
-        Array.isArray(result.scannedImages) &&
-        result.scannedImages.length > 0
-      ) {
+      if (Array.isArray(result.scannedImages) && result.scannedImages.length > 0) {
         for (let idx = 0; idx < result.scannedImages.length; idx++) {
           const imagePath = result.scannedImages[idx];
 

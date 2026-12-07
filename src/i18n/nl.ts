@@ -1,4 +1,3 @@
-/* eslint-disable max-len */
 import type { TranslationKeysType } from './types';
 
 export const nl: TranslationKeysType = {
@@ -42,7 +41,7 @@ export const nl: TranslationKeysType = {
     title: 'Acties',
     skip: 'Overslaan',
     action_success: 'Actie succesvol ingediend',
-    no_selectable_users: 'Geen selecteerbare gebruikers'
+    no_selectable_users: 'Geen selecteerbare gebruikers',
   },
   invoice_action_select: {
     title: 'Acties',

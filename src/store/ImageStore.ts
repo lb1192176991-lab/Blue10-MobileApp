@@ -9,7 +9,6 @@ export class DocumentType {
   static readonly SALES_INVOICE = new DocumentType('sales_invoice', 2);
   static readonly PACKING_SLIP = new DocumentType('packing_slip', 3);
 
-  // eslint-disable-next-line no-useless-constructor
   private constructor(
     public readonly key: string,
     public readonly documentType: number,
