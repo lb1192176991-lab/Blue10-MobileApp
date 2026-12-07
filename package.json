@@ -80,6 +80,7 @@
   },
   "devDependencies": {
     "@babel/core": "^7.28.4",
+    "@testing-library/react-native": "^13.3.3",
     "@types/jest": "^29.5.14",
     "@typescript-eslint/eslint-plugin": "^8.45.0",
     "@typescript-eslint/parser": "^8.45.0",
@@ -90,6 +91,7 @@
     "jest-expo": "~54.0.12",
     "metro-react-native-babel-transformer": "^0.77.0",
     "prettier": "^3.6.2",
+    "react-test-renderer": "19.1.0",
     "ts-node": "^10.9.2"
   },
   "private": true,
@@ -115,10 +117,10 @@
     ],
     "coverageThreshold": {
       "global": {
-        "statements": 12,
-        "branches": 7,
-        "functions": 15,
-        "lines": 12
+        "statements": 20,
+        "branches": 17,
+        "functions": 18,
+        "lines": 21
       }
     }
   }
