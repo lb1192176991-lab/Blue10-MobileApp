@@ -17,7 +17,7 @@ export const nl: TranslationKeysType = {
   },
   fetch_error_message: {
     button_retry: 'Opnieuw proberen',
-    description: 'Er ging iets nog goed bij het ophalen van gegevens. Probeer het nogmaals.',
+    description: 'Er ging iets niet goed bij het ophalen van gegevens. Probeer het nogmaals.',
     title: 'Er ging iets niet goed!',
   },
   general: {
